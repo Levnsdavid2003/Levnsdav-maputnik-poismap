@@ -13,18 +13,53 @@
     "x": 40,
     "y": 0
   },
-  "sports": {
+  "hospital": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
     "x": 80,
     "y": 0
   },
-  "tattoo": {
+  "pharmacy": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
     "x": 0,
     "y": 40
+  },
+  "restaurant": {
+    "height": 40,
+    "pixelRatio": 2,
+    "width": 40,
+    "x": 0,
+    "y": 80
+  },
+  "shopping": {
+    "height": 40,
+    "pixelRatio": 2,
+    "width": 40,
+    "x": 40,
+    "y": 40
+  },
+  "sports": {
+    "height": 40,
+    "pixelRatio": 2,
+    "width": 40,
+    "x": 80,
+    "y": 40
+  },
+  "tattoo": {
+    "height": 40,
+    "pixelRatio": 2,
+    "width": 40,
+    "x": 40,
+    "y": 80
+  },
+  "weapons": {
+    "height": 40,
+    "pixelRatio": 2,
+    "width": 40,
+    "x": 80,
+    "y": 80
   }
 }
