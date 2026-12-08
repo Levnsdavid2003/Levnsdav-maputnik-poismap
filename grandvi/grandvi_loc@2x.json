@@ -10,70 +10,84 @@
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 0,
-    "y": 40
+    "x": 40,
+    "y": 0
   },
   "bus_stop": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 0,
-    "y": 80
+    "x": 80,
+    "y": 0
   },
   "clothes": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 40,
+    "x": 120,
     "y": 0
   },
   "clothes_secondhand": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 40,
-    "y": 40
+    "x": 160,
+    "y": 0
   },
   "electric_charge": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 40,
-    "y": 80
+    "x": 200,
+    "y": 0
   },
   "fast_food": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 80,
-    "y": 0
+    "x": 0,
+    "y": 40
   },
   "ferry_terminal": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 80,
-    "y": 40
+    "x": 0,
+    "y": 80
+  },
+  "gas_station": {
+    "height": 40,
+    "pixelRatio": 2,
+    "width": 40,
+    "x": 0,
+    "y": 120
   },
   "golf": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 80,
-    "y": 80
+    "x": 0,
+    "y": 160
+  },
+  "hair_saloon": {
+    "height": 40,
+    "pixelRatio": 2,
+    "width": 40,
+    "x": 0,
+    "y": 200
   },
   "hospital": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 120,
-    "y": 0
+    "x": 40,
+    "y": 40
   },
   "pharmacy": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 120,
+    "x": 80,
     "y": 40
   },
   "raceway": {
@@ -81,41 +95,41 @@
     "pixelRatio": 2,
     "width": 40,
     "x": 120,
-    "y": 80
+    "y": 40
   },
   "restaurant": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
     "x": 160,
-    "y": 0
+    "y": 40
   },
   "shopping": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
     "x": 200,
-    "y": 0
+    "y": 40
   },
   "sports": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 160,
-    "y": 40
+    "x": 40,
+    "y": 80
   },
   "tattoo": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 160,
-    "y": 80
+    "x": 40,
+    "y": 120
   },
   "weapons": {
     "height": 40,
     "pixelRatio": 2,
     "width": 40,
-    "x": 200,
-    "y": 40
+    "x": 40,
+    "y": 160
   }
 }
